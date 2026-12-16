@@ -1,14 +1,14 @@
 {
   "last_update_id": 0,
   "current_book_index": 0,
-  "current_item_index": 72,
+  "current_item_index": 73,
   "book_queue": [
     "01_oxford_word_skills_basic.json"
   ],
   "completed_books": [],
   "srs_queue": [],
-  "streak_days": 30,
-  "last_active_date": "2026-12-15",
-  "total_mastered": 70,
+  "streak_days": 31,
+  "last_active_date": "2026-12-16",
+  "total_mastered": 71,
   "total_reviewed": 0
 }
